@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ready for AI</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+<div class="wrap">
+  <header class="bar">
+    <a class="brand" href="#home"><img src="yaaace-logo.png" alt="YAAACE logo" width="40" height="40"><span>YAAACE · Ready for AI</span></a>
+    <nav class="nav" id="nav" aria-label="Sections">
+      <a href="#students" data-v="students">Students</a>
+      <a href="#educators" data-v="educators">Educators</a>
+      <a href="#administrators" data-v="administrators">Administrators</a>
+      <a href="#library" data-v="library">Library</a>
+      <a href="#help" data-v="help">Help</a>
+      <button type="button" class="ask" id="fab" data-chat="open" aria-haspopup="dialog">Assistant</button>
+    </nav>
+    <form class="find" id="find" role="search"><input type="search" id="q" placeholder="Search" aria-label="Search the site" autocomplete="off"></form>
+  </header>
+  <main id="view"></main>
+  <footer>
+    <div><b>Ready for AI</b><p>A YAAACE program that teaches Ontario secondary school students and educators to use artificial intelligence with judgment.</p></div>
+    <div><b>Learn</b><a href="#students">Students</a><a href="#educators">Educators</a><a href="#library">Resource library</a><a href="#administrators">Administrators</a></div>
+    <div><b>Support</b><a href="#help">Help center</a><button type="button" class="flink" data-chat="open">Assistant</button><button type="button" class="flink" data-tour>Guided tour</button></div>
+  </footer>
+</div>
+<aside class="chat" id="chat" role="dialog" aria-modal="true" aria-label="Assistant" hidden>
+  <header><b>Ready for AI · Assistant</b><button type="button" class="x" data-chat="close">Close</button></header>
+  <div class="log" id="chat-log" aria-live="polite"></div>
+  <form id="chat-form"><div class="field"><textarea id="chat-in" rows="1" placeholder="Ask about the courses" aria-label="Your question"></textarea><button class="go" type="submit" id="chat-send" aria-label="Send">↑</button></div></form>
+  <p class="fine">The AI assistant can give you a wrong answer. Do not enter names or personal information.</p>
+</aside>
+
+<script src="app.js"></script>
+</body>
+</html>
